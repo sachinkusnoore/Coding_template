@@ -15,6 +15,11 @@ rules.
   languages by copying the pattern.
 - `rules/practices.md` — language-independent rules: clean code, testing,
   security, error handling, git workflow.
+- `rules/security.md` — secrets, dependencies, untrusted content, least
+  privilege, pre-commit checks. Original checklist written for this
+  template.
+- `rules/review.md` — code review checklist: correctness, security, tests,
+  scope discipline.
 - `.kiro/steering.md` — Kiro's steering file. Short version of the same
   rules; points at `AGENTS.md`.
 - `.editorconfig` — basic formatting defaults (UTF-8, LF, final newline,

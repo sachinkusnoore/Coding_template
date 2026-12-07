@@ -37,6 +37,7 @@
   - Java → `rules/java.md`
   - Python → `rules/python.md`
   - TypeScript / JavaScript → `rules/typescript.md`
+- Security → `rules/security.md`. Reviewing a change → `rules/review.md`.
 - Formatter is the law: run it before finishing; never hand-format.
 - One clear purpose per function; keep functions short.
 - No commented-out code — delete it, git remembers. But never delete an
